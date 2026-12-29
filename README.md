@@ -14,7 +14,7 @@
 
 Graduado em **Análise e Desenvolvimento de Sistemas** e pós-graduando em **Gestão de TI** pela Universidade Veiga de Almeida (UVA), com passagem pela trilha de tecnologia e dados do **ESPOCC** (Observatório de Favelas) e atuação voluntária na **TETO Brasil**. Meu trabalho cruza suporte técnico, análise de dados, documentação, autonomia digital e memória visual fora dos moldes genéricos.
 
-- **Atuação & foco:** Suporte N1/N2, Experiência do Cliente, Análise de Sistemas, Governança de TI e Dados (disponibilidade para escala 6x1).
+- **Atuação & foco:** Suporte N1/N2, CX, Análise de Sistemas, Governança de TI e Dados/Narrativas.
 
 ---
 
@@ -28,8 +28,6 @@ Graduado em **Análise e Desenvolvimento de Sistemas** e pós-graduando em **Ges
 ---
 
 ### Ferramentas, linguagens & práticas
-
-> Paleta aplicada nos badges: **Verde Mata** (`#2E5A36`), **Ocre Solar** (`#C88A1E`) e **Terracota** (`#A64B2A`).
 
 [![Python](https://img.shields.io/badge/PYTHON-2E5A36?style=for-the-badge&logo=python&logoColor=F5EFE6)](#)
 [![JavaScript](https://img.shields.io/badge/JAVASCRIPT-C88A1E?style=for-the-badge&logo=javascript&logoColor=1A1714)](#)
