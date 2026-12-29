@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="./gil_santos.jpg" alt="Gilvan Santana (Gil)" width="180" />
-
 # Gilvan Santana (Gil)
 
 **Sistemas • Dados & Narrativas • Fotografia Documental**  
