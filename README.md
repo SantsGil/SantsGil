@@ -2,7 +2,7 @@
 
 # Gil Santana
 
-**Sistemas • Dados & Narrativas • Fotografia Documental**  
+**Analista de sistemas • Dados & Narrativas • Fotografia Documental • Comunicação Crítica**  
 *Maré, Rio de Janeiro — RJ, Brasil*
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-2E5A36?style=for-the-badge&logo=linkedin&logoColor=F5EFE6)](https://www.linkedin.com/in/gilsants/)
