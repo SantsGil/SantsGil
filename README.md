@@ -1,6 +1,6 @@
 <div align="center">
 
-# Gilvan Santana (Gil)
+# Gil Santana
 
 **Sistemas • Dados & Narrativas • Fotografia Documental**  
 *Maré, Rio de Janeiro — RJ, Brasil*
